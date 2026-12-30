@@ -1,4 +1,4 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=atharvagarud137"><picture>
+[<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=atharvagarud137"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=atharvagarud137&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-map?username=atharvagarud137&mode=dark&v=2026-11-11" width="100%" alt="Atharva Garud's repositories as a metro map, one line per language" />
 </picture></a>
@@ -26,3 +26,4 @@
 <a href="https://github.com/atharvagarud137">GitHub</a> · <a href="https://atharvagarud137.github.io/">Website</a>
 
 <sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=atharvagarud137">GitSkins</a></sub>
+](https://github.com/Atharvagarud137)
